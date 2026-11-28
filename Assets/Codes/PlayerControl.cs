@@ -198,4 +198,9 @@ public class PlayerControl : MonoBehaviour
            other.isTrigger = false;// Deshabilitar la propiedad isTrigger
        }
    }
+   public void KillPlayer()
+    {
+        transform.position = savePoint;
+        rb.velocity = Vector2.zero;
+    }
 }
