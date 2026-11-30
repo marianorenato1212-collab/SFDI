@@ -9,6 +9,8 @@ TagManager:
   - rocky
   - Gem
   - Magnet
+  - Enemy
+  - Edge
   layers:
   - Default
   - TransparentFX
